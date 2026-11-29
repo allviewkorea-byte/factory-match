@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27T09:31:06.654693+00:00",
+  "updated_at": "2026-11-29T08:25:13.408726+00:00",
   "posts": [
     {
       "slug": "서울-cnc-가공-업체-추천-3선-정밀가공-발주-가이드",
@@ -2089,6 +2089,23 @@
       "thumbnail": "/magazine/posts/경북-봉제-공장-견적-비교-가이드/hero.jpg",
       "hero_image_url": "/magazine/posts/경북-봉제-공장-견적-비교-가이드/hero.jpg",
       "published_at": "2026-11-27T09:31:06.654693+00:00",
+      "views": 0
+    },
+    {
+      "slug": "서울-도장-표면처리-견적-비교-가이드",
+      "title": "서울 도장 / 표면처리 견적 비교 가이드",
+      "subtitle": "서울 도장 / 표면처리 견적을 제대로 비교하는 기준과 체크포인트를 정리했습니다.",
+      "meta_desc": "서울 도장 / 표면처리 견적을 제대로 비교하는 기준과 체크포인트를 정리했습니다.",
+      "kw": "서울 도장 / 표면처리 업체",
+      "category": "compare",
+      "industry_key": "coating",
+      "industry_name": "도장 / 표면처리",
+      "region": "서울",
+      "count_label": null,
+      "thumbnail_url": "/magazine/posts/서울-도장-표면처리-견적-비교-가이드/hero.jpg",
+      "thumbnail": "/magazine/posts/서울-도장-표면처리-견적-비교-가이드/hero.jpg",
+      "hero_image_url": "/magazine/posts/서울-도장-표면처리-견적-비교-가이드/hero.jpg",
+      "published_at": "2026-11-29T08:25:13.408726+00:00",
       "views": 0
     }
   ]
