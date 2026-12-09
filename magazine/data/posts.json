@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T09:35:05.453856+00:00",
+  "updated_at": "2026-12-09T12:27:15.284964+00:00",
   "posts": [
     {
       "slug": "서울-cnc-가공-업체-추천-3선-정밀가공-발주-가이드",
@@ -2174,6 +2174,23 @@
       "thumbnail": "/magazine/posts/경남-주조-공장-견적-비교-가이드/hero.jpg",
       "hero_image_url": "/magazine/posts/경남-주조-공장-견적-비교-가이드/hero.jpg",
       "published_at": "2026-12-07T09:35:05.453856+00:00",
+      "views": 0
+    },
+    {
+      "slug": "인천-봉제-공장-업체-찾는-법",
+      "title": "인천 봉제 공장 업체 찾는 법",
+      "subtitle": "인천 봉제 공장 업체를 찾는 실전 방법과 선정 기준을 정리했습니다.",
+      "meta_desc": "인천 봉제 공장 업체를 찾는 실전 방법과 선정 기준을 정리했습니다.",
+      "kw": "인천 봉제 공장 업체",
+      "category": "guide",
+      "industry_key": "sewing",
+      "industry_name": "봉제 공장",
+      "region": "인천",
+      "count_label": null,
+      "thumbnail_url": "/magazine/posts/인천-봉제-공장-업체-찾는-법/hero.jpg",
+      "thumbnail": "/magazine/posts/인천-봉제-공장-업체-찾는-법/hero.jpg",
+      "hero_image_url": "/magazine/posts/인천-봉제-공장-업체-찾는-법/hero.jpg",
+      "published_at": "2026-12-09T12:27:15.284964+00:00",
       "views": 0
     }
   ]
