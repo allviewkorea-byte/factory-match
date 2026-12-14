@@ -740,23 +740,16 @@ def build_faq_schema(body_md):
         return ""
     items = []
     for q, a in faqs[:5]:
-        a_clean = re.sub(r'\*\*|\*', '', a.strip())[:300]
-        items.append(f'''    {{
-      "@type": "Question",
-      "name": "{q.strip()}",
-      "acceptedAnswer": {{"@type": "Answer", "text": "{a_clean}"}}
-    }}''')
-    items_joined = ",\n".join(items)
-    schema = f'''<script type="application/ld+json">
-{{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-{items_joined}
-  ]
-}}
-</script>'''
-    return schema
+        a_clean = re.sub(r'\*\*|\*', '', a.strip())
+        a_clean = re.sub(r'^A\.\s*', '', re.sub(r'\s+', ' ', a_clean))[:300]
+        items.append({
+            "@type": "Question",
+            "name": re.sub(r'\s+', ' ', q.strip()),
+            "acceptedAnswer": {"@type": "Answer", "text": a_clean},
+        })
+    data = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": items}
+    payload = json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    return f'<script type="application/ld+json">\n{payload}\n</script>'
 
 def render_article_html(post, body_html, body_md, hero_photo):
     """개별 글 HTML 페이지 생성 — SEO 메타태그 강화"""
